@@ -1,4 +1,5 @@
 #  About Me
+<img width="1224" height="300" alt="WhatsApp Image 2026-08-20 at 13 08 52" src="https://github.com/user-attachments/assets/9ddafdde-4427-4f9d-941b-eab974ba254a" />
 
 ```json
 {
