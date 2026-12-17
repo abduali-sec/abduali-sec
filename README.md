@@ -1,61 +1,61 @@
-#  About Me
-<img width="1224" height="450" alt="WhatsApp Image 2026-08-20 at 13 25 43" src="https://github.com/user-attachments/assets/2d7c7a75-1c68-476e-a971-48fd14d49e40" />
+# Abduali — Linux, Systems & Cybersecurity
 
+I build practical tools for Linux system administration, automation, and defensive cybersecurity. I enjoy understanding how operating systems and networks work, then turning that knowledge into small, useful projects.
 
-```json
-{
-  "age": 14,
-  "role": "Self-taught Developer",
-  "focus": "Low-level Systems & Automation",
-  "motto": "Finding order in the middle of chaos"
-}
+My current focus is **Linux tooling, Python development, networking fundamentals, and defensive security**. I learn by building, testing, documenting, and improving real projects.
 
-💭 Philosophy
-> Code is just logic waiting to make sense. Observing, creating, and improving day by day — patient with progress, strict with process.
-> 
-🛠️ Tech Stack & Skills
- * Fluent in: Python • JavaScript
- * Currently exploring: C++ (diving into algorithms & low-level memory management)
- * Interests: Building custom tools, automation, system architecture, and optimization
-📈 What I'm Up To
- * 🛠️ Building side-projects & automation bots
- * 📖 Reading about computer science fundamentals, OS concepts, and system design
- * ⚡ Constantly breaking stuff just to understand how it works under the hood
-<details>
-<summary><b>📖 Read More / Detailed Info</b></summary>
- * Learning Goal: Mastering C++ to gain a deeper understanding of memory management and execution speed.
- * Current Setup: Crafting minimalist and optimized workflows.
- * Approach: I believe clean code comes from deep work and quiet focus. Always open to discussing interesting projects, code architecture, or tech literature.
-</details>
+## Focus Areas
+
+- **Linux systems:** command-line workflows, system diagnostics, services, processes, and package management.
+- **Programming:** Python for automation and system tools; actively developing my skills in Rust, C/C++, and shell scripting.
+- **Networking:** TCP/IP, DNS, ports, connection diagnostics, and packet inspection fundamentals.
+- **Defensive security:** SSH configuration checks, authentication-log review, file-integrity monitoring, security baselines, and incident triage fundamentals.
+- **Research:** responsible OSINT and security learning in authorized environments.
+
+## Featured Projects
+
+### [TermiCore](https://github.com/abduali-dev/TermiCore)
+A lightweight terminal-based Linux control center for system monitoring, diagnostics, package management, services, and security checks.
+
+### [SecHub](https://github.com/abduali-dev/sec-hub)
+A resource portal for learning Linux, computer networking, OSINT, and cybersecurity, with a focus on practical and accessible references.
+
+### [DroidBridge](https://github.com/abduali-dev/DroidBridge)
+A Linux utility for working with Android devices over USB using Android Debug Bridge (ADB), with an emphasis on explicit user actions and local control.
+
+## Tools & Technologies
+
+**Working with:**
+
+- Python
+- Linux (Arch Linux, Gentoo, and Linux Mint environments)
+- Bash and command-line tools
+- Git and GitHub
+- Networking utilities such as `ip`, `ss`, `tcpdump`, and Wireshark
+
+**Currently learning and exploring:**
+
+- Rust
+- C and C++
+- Linux internals and system programming
+- Defensive security engineering and detection techniques
+
+## Principles
+
+- Prefer lightweight tools and clear interfaces.
+- Keep monitoring and diagnostics local by default.
+- Make potentially destructive actions explicit and require confirmation.
+- Document limitations instead of overstating capabilities.
+- Test changes and keep projects maintainable.
+
+## Security & Responsible Use
+
+I use security tools only on systems I own, intentionally vulnerable labs, or targets where I have explicit permission. My projects are intended for learning, administration, and defensive security—not unauthorized access.
+
+## Current Direction
+
+I am continuing to build a portfolio around Linux, systems programming, networking, and defensive cybersecurity. I am especially interested in tools that help people understand and protect their own systems. I am also developing ideas for a local-first Linux security monitoring project under the Veyra name; its public repository will be linked here once the source code is published.
 
 ---
 
-### Перевод на русский (для понимания)
-
-# ⚡ Обо мне
-
-```json
-{
-  "возраст": 14,
-  "роль": "Разработчик-самоучка",
-  "фокус": "Низкоуровневые системы и автоматизация",
-  "девиз": "Нахожу порядок посреди хаоса"
-}
-
-💭 Философия
-> Код — это просто логика, которая ждет своего смысла. Наблюдаю, создаю и улучшаю день за днем — терпелив к прогрессу, строг к процессу.
-> 
-🛠️ Стек технологий и навыки
- * Уверенно знаю: Python • JavaScript
- * Сейчас изучаю: C++ (погружаюсь в алгоритмы и низкоуровневую работу с памятью)
- * Интересы: Создание кастомных утилит, автоматизация, архитектура систем и оптимизация
-📈 Чем занимаюсь
- * 🛠️ Пилю сайд-проекты и ботов для автоматизации
- * 📖 Читаю про базовые концепции Computer Science, устройство ОС и проектирование систем
- * ⚡ Постоянно ломаю вещи просто для того, чтобы понять, как они работают изнутри
-<details>
-<summary><b>📖 Читать далее / Подробная информация</b></summary>
- * Цель в обучении: Освоить C++, чтобы глубже понять управление памятью и скорость выполнения.
- * Текущий сетап: Создание минималистичных и оптимизированных рабочих процессов.
- * Подход: Верю, что чистый код рождается в тишине и глубокой концентрации. Всегда открыт для обсуждения интересных проектов, архитектуры кода и технической литературы.
-</details>
+*Building, learning, testing, and improving — one project at a time.*
