@@ -1,61 +1,101 @@
-# Abduali — Linux, Systems & Cybersecurity
+<div align="center">
 
-I build practical tools for Linux system administration, automation, and defensive cybersecurity. I enjoy understanding how operating systems and networks work, then turning that knowledge into small, useful projects.
+# ABDUALI
 
-My current focus is **Linux tooling, Python development, networking fundamentals, and defensive security**. I learn by building, testing, documenting, and improving real projects.
+### Independent Developer · Software · Linux & Systems · Security
 
-## Focus Areas
+I build practical software, explore how systems work, and learn by turning ideas into working projects.
 
-- **Linux systems:** command-line workflows, system diagnostics, services, processes, and package management.
-- **Programming:** Python for automation and system tools; actively developing my skills in Rust, C/C++, and shell scripting.
-- **Networking:** TCP/IP, DNS, ports, connection diagnostics, and packet inspection fundamentals.
-- **Defensive security:** SSH configuration checks, authentication-log review, file-integrity monitoring, security baselines, and incident triage fundamentals.
-- **Research:** responsible OSINT and security learning in authorized environments.
+[![GitHub](https://img.shields.io/badge/GitHub-abduali--sec-181717?style=for-the-badge&logo=github)](https://github.com/abduali-sec)
+[![Telegram](https://img.shields.io/badge/Telegram-@abdu__sec-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/abdu_sec)
 
-## Featured Projects
-
-### [TermiCore](https://github.com/abduali-dev/TermiCore)
-A lightweight terminal-based Linux control center for system monitoring, diagnostics, package management, services, and security checks.
-
-### [SecHub](https://github.com/abduali-dev/sec-hub)
-A resource portal for learning Linux, computer networking, OSINT, and cybersecurity, with a focus on practical and accessible references.
-
-### [DroidBridge](https://github.com/abduali-dev/DroidBridge)
-A Linux utility for working with Android devices over USB using Android Debug Bridge (ADB), with an emphasis on explicit user actions and local control.
-
-## Tools & Technologies
-
-**Working with:**
-
-- Python
-- Linux (Arch Linux, Gentoo, and Linux Mint environments)
-- Bash and command-line tools
-- Git and GitHub
-- Networking utilities such as `ip`, `ss`, `tcpdump`, and Wireshark
-
-**Currently learning and exploring:**
-
-- Rust
-- C and C++
-- Linux internals and system programming
-- Defensive security engineering and detection techniques
-
-## Principles
-
-- Prefer lightweight tools and clear interfaces.
-- Keep monitoring and diagnostics local by default.
-- Make potentially destructive actions explicit and require confirmation.
-- Document limitations instead of overstating capabilities.
-- Test changes and keep projects maintainable.
-
-## Security & Responsible Use
-
-I use security tools only on systems I own, intentionally vulnerable labs, or targets where I have explicit permission. My projects are intended for learning, administration, and defensive security—not unauthorized access.
-
-## Current Direction
-
-I am continuing to build a portfolio around Linux, systems programming, networking, and defensive cybersecurity. I am especially interested in tools that help people understand and protect their own systems. I am also developing ideas for a local-first Linux security monitoring project under the Veyra name; its public repository will be linked here once the source code is published.
+</div>
 
 ---
 
-*Building, learning, testing, and improving — one project at a time.*
+## About Me
+
+I'm an independent developer interested in building useful tools and understanding the software and systems behind them. I work across different areas instead of focusing on a single product or technology: Linux environments, automation, application development, and defensive-security experiments.
+
+This account is my **main personal portfolio** — a place for projects, experiments, and things I'm learning. My interests evolve, and the work here is not limited to one ecosystem, language, or platform.
+
+## What I Explore
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>01 / Software</h3>
+      <p>Programming, utilities, automation, application prototypes, interfaces, and maintainable project structure.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>02 / Systems</h3>
+      <p>Linux, operating-system fundamentals, command-line tools, package management, services, and system diagnostics.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>03 / Security</h3>
+      <p>Defensive security, host auditing, file integrity, authentication events, network visibility, and safe lab research.</p>
+    </td>
+  </tr>
+</table>
+
+## Selected Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/abduali-sec/veyralinux">Veyra Linux</a></h3>
+      <p>A Linux distribution project based on Arch Linux, bringing together a desktop experience and a collection of system tools.</p>
+      <p><sub>Linux · Shell · System tools · Package management</sub></p>
+      <p><a href="https://github.com/abduali-sec/veyra-packages">Package catalog</a> · <a href="https://github.com/abduali-sec/veyra-repo">Package repository</a> · <a href="https://github.com/abduali-sec/veyra-site">Website source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/abduali-sec/CyberSecurity">ShieldCore</a></h3>
+      <p>A Windows defensive-security demonstration prototype exploring file and process scanning, SHA-256 checks, heuristic risk scoring, and local quarantine workflows.</p>
+      <p><sub>Windows · C++ · Defensive security · Prototype</sub></p>
+      <p><sub>For research and demonstrations; not a production antivirus.</sub></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/abduali-sec?tab=repositories">Explore all repositories →</a>
+</p>
+
+## Tools & Technologies
+
+<div align="center">
+
+![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+I use different tools depending on the problem. Some are part of my current workflow; others are technologies I'm actively exploring and improving through projects.
+
+## Currently Learning
+
+- Linux internals, operating-system concepts, and system programming.
+- C and C++ fundamentals, memory, and lower-level development.
+- Networking: TCP/IP, DNS, ports, and traffic analysis.
+- Defensive-security methods, detection logic, and incident triage.
+- Software architecture, testing, and release workflows.
+
+## How I Work
+
+- Build practical projects and describe their capabilities honestly.
+- Prefer clear, maintainable code over unnecessary complexity.
+- Test changes and document known limitations.
+- Keep security experiments authorized and defensive.
+- Treat privacy and user control as part of good engineering.
+
+---
+
+<div align="center">
+  <sub>Learning by building · Improving through practice</sub>
+</div>
